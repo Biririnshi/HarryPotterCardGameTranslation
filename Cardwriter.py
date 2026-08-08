@@ -144,6 +144,7 @@ def build_card_html(card: dict, image_path: str) -> str:
       line-height: 1.1;
       display: inline-block;
       padding: 0.4rem 1rem 0.1rem 1rem;
+      margin-bottom: 0.2rem;
       border-radius: 20%;
       font-size: 22px;
       font-weight: 650;
