@@ -2680,7 +2680,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)〈Discard this Card〉Ready up to one [Gryffindor] Allied Character \n(BREAK) Ready up to one Allied Character ",
+    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)(Discard this Card)Ready up to one [Gryffindor] Allied Character \n(BREAK) Ready up to one Allied Character ",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -2717,7 +2717,7 @@
   {
     "id": 149,
     "cardNumber": "01-056",
-    "cardName": "The Blood Baron",
+    "cardName": "The Bloody Baron",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -2730,7 +2730,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)〈Discard this Card〉Ready up to one [Slytherine] Allied Character \n(BREAK) Ready up to one Allied Character ",
+    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)(Discard this Card)Ready up to one [Slytherine] Allied Character \n(BREAK) Ready up to one Allied Character ",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -2780,7 +2780,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)〈Discard this Card〉Ready up to one [Ravenclaw] Allied Character \n(BREAK) Ready up to one Allied Character ",
+    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)(Discard this Card)Ready up to one [Ravenclaw] Allied Character \n(BREAK) Ready up to one Allied Character ",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -2817,7 +2817,7 @@
   {
     "id": 151,
     "cardNumber": "01-058",
-    "cardName": "The Fat Frier",
+    "cardName": "The Fat Friar",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -2830,7 +2830,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)〈Discard this Card〉Ready up to one [Hufflepuff] Allied Character \n(BREAK) Ready up to one Allied Character ",
+    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)(Discard this Card)Ready up to one [Hufflepuff] Allied Character \n(BREAK) Ready up to one Allied Character ",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -2880,7 +2880,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)〈Discard this Card〉Ready one card in your Mana Field",
+    "text": "(Supporter)\n(Declare) (Opponent's Turn) (Duel)(Discard this Card)Ready one card in your Mana Field",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -3707,7 +3707,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "(Declare) (Duel) (5 MP) Discard one Card from your Hand〉Change the target of your Opponent's attack to a Allied Character of your choice",
+    "text": "(Declare) (Duel) (5 MP) Discard one Card from your Hand)Change the target of your Opponent's attack to a Allied Character of your choice",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [],
@@ -6166,7 +6166,7 @@
   {
     "id": 177,
     "cardNumber": "01-003(holo)",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -6205,7 +6205,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6257,7 +6257,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6305,7 +6305,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6353,7 +6353,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6401,7 +6401,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6449,7 +6449,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6501,7 +6501,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6553,7 +6553,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6605,7 +6605,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6614,7 +6614,7 @@
   {
     "id": 186,
     "cardNumber": "01-012(holo)",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -6644,7 +6644,7 @@
     "products": [
       {
         "id": 1,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.1"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.1"
       }
     ],
     "qas": [],
@@ -6696,7 +6696,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -6748,7 +6748,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -6757,7 +6757,7 @@
   {
     "id": 203,
     "cardNumber": "02-003",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -6770,7 +6770,7 @@
     "mp": 1,
     "ap": 2,
     "dp": 3,
-    "text": "〔Pリンク「ハリー・ポッター」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
+    "text": "〔Pリンク「Harry Potter」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -6796,7 +6796,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -6857,7 +6857,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -6918,7 +6918,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -6973,7 +6973,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7044,7 +7044,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7103,7 +7103,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -7155,7 +7155,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7216,7 +7216,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7285,7 +7285,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7307,7 +7307,7 @@
   {
     "id": 230,
     "cardNumber": "02-012",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -7350,7 +7350,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7362,7 +7362,7 @@
       },
       {
         "id": 124,
-        "question": "02-012「ハリー・ポッター」をプレイし、「〔自動〕〔エントリー〕/〔アタック〕〔ターン1回〕①」の〔エントリー〕の「①」を支払わず、効果を発動しませんでした。その後、02-012「ハリー・ポッター」に02-074「ニンバス2000」を装備し、アタックする際、〔アタック〕の「①」を支払って効果を発動することはできますか。",
+        "question": "02-012「Harry Potter」をプレイし、「〔自動〕〔エントリー〕/〔アタック〕〔ターン1回〕①」の〔エントリー〕の「①」を支払わず、効果を発動しませんでした。その後、02-012「Harry Potter」に02-074「ニンバス2000」を装備し、アタックする際、〔アタック〕の「①」を支払って効果を発動することはできますか。",
         "answer": "発動できません。〔自動〕で〔ターン1回〕と書かれた効果は、1回目の発動タイミングにおいて、コストを支払わずに発動しなかった場合も、〔ターン1回〕を発動したものとして扱います。",
         "updatedAt": "2026-08-24"
       },
@@ -7375,7 +7375,7 @@
       {
         "id": 127,
         "question": "「〔自動〕〔エントリー〕/〔アタック〕〔ターン1回〕①」の「①」は、必ず支払う必要がありますか。",
-        "answer": "いいえ、必ず支払う必要はありません。\n〔自動〕は必ず発動させる必要がありますが、その後に記載された「①」「⤵」「〈○○を捨て札にする〉」といった追加のコストの支払いは任意になります。\nただし、追加のコストを支払わない場合、効果を発動することはできません。",
+        "answer": "いいえ、必ず支払う必要はありません。\n〔自動〕は必ず発動させる必要がありますが、その後に記載された「①」「⤵」「(○○を捨て札にする)」といった追加のコストの支払いは任意になります。\nただし、追加のコストを支払わない場合、効果を発動することはできません。",
         "updatedAt": "2026-08-24"
       }
     ],
@@ -7384,7 +7384,7 @@
   {
     "id": 234,
     "cardNumber": "02-013",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -7397,7 +7397,7 @@
     "mp": null,
     "ap": 6,
     "dp": 6,
-    "text": "〔Pリンク「ハリー・ポッター」〕〔自動〕〔アタック〕〔ターン1回〕\n自分の決闘場に「ハリー・ポッター」のカードが4枚以上いる場合、相手キャラ1枚までを、ターン終了時まで、-4/-4する。",
+    "text": "〔Pリンク「Harry Potter」〕〔自動〕〔アタック〕〔ターン1回〕\n自分の決闘場に「Harry Potter」のカードが4枚以上いる場合、相手キャラ1枚までを、ターン終了時まで、-4/-4する。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -7423,7 +7423,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7478,7 +7478,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -7526,7 +7526,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7581,7 +7581,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7636,7 +7636,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -7688,7 +7688,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7759,7 +7759,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7824,7 +7824,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -7872,7 +7872,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -7931,7 +7931,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -7983,7 +7983,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8031,7 +8031,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8075,7 +8075,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8117,7 +8117,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8159,7 +8159,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8168,7 +8168,7 @@
   {
     "id": 263,
     "cardNumber": "02-028",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -8211,13 +8211,13 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
       {
         "id": 137,
-        "question": "02-028「ハリー・ポッター」の「デッキの上から3枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。手札に移した場合、手札1枚を捨て札にする。その後、残りのカードを任意の順番でデッキの下に移す。」で、デッキ内にある表向きの02-033「金のスニッチ」を手札に移した場合と、手札に移さずデッキの下に移した場合の処理はどうなりますか。",
+        "question": "02-028「Harry Potter」の「デッキの上から3枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。手札に移した場合、手札1枚を捨て札にする。その後、残りのカードを任意の順番でデッキの下に移す。」で、デッキ内にある表向きの02-033「金のスニッチ」を手札に移した場合と、手札に移さずデッキの下に移した場合の処理はどうなりますか。",
         "answer": "手札に加えた場合は、「表向きのこのカードがデッキから手札に移る場合」が発動します。\n手札に移さず、デッキの下に移す場合は、裏向きにしてからデッキの下に移します。\nデッキにある表向きのカードは、デッキをシャッフルする効果・デッキを見る効果・デッキから公開される効果の対象に含まれ、山札の上や下などに戻る際は、裏向きにしてデッキに戻します。",
         "updatedAt": "2026-08-24"
       }
@@ -8270,7 +8270,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8322,7 +8322,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8374,7 +8374,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8404,7 +8404,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8446,7 +8446,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8458,7 +8458,7 @@
       },
       {
         "id": 137,
-        "question": "02-028「ハリー・ポッター」の「デッキの上から3枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。手札に移した場合、手札1枚を捨て札にする。その後、残りのカードを任意の順番でデッキの下に移す。」で、デッキ内にある表向きの02-033「金のスニッチ」を手札に移した場合と、手札に移さずデッキの下に移した場合の処理はどうなりますか。",
+        "question": "02-028「Harry Potter」の「デッキの上から3枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。手札に移した場合、手札1枚を捨て札にする。その後、残りのカードを任意の順番でデッキの下に移す。」で、デッキ内にある表向きの02-033「金のスニッチ」を手札に移した場合と、手札に移さずデッキの下に移した場合の処理はどうなりますか。",
         "answer": "手札に加えた場合は、「表向きのこのカードがデッキから手札に移る場合」が発動します。\n手札に移さず、デッキの下に移す場合は、裏向きにしてからデッキの下に移します。\nデッキにある表向きのカードは、デッキをシャッフルする効果・デッキを見る効果・デッキから公開される効果の対象に含まれ、山札の上や下などに戻る際は、裏向きにしてデッキに戻します。",
         "updatedAt": "2026-08-24"
       },
@@ -8525,7 +8525,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8562,7 +8562,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8592,7 +8592,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8608,7 +8608,7 @@
   {
     "id": 279,
     "cardNumber": "02-037",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -8621,7 +8621,7 @@
     "mp": 1,
     "ap": 3,
     "dp": 3,
-    "text": "〔常時〕\n自分の決闘場に「ハリー・ポッター」のカードが3枚以上いる場合、このカードを、+2/+2する。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "text": "〔常時〕\n自分の決闘場に「Harry Potter」のカードが3枚以上いる場合、このカードを、+2/+2する。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -8647,7 +8647,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8702,7 +8702,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8724,7 +8724,7 @@
     "mp": 1,
     "ap": 3,
     "dp": 3,
-    "text": "〔自動〕〔自分のターン終了時〕\n味方「ハリー・ポッター」または「ロン・ウィーズリー」のカード1枚までを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "text": "〔自動〕〔自分のターン終了時〕\n味方「Harry Potter」または「ロン・ウィーズリー」のカード1枚までを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -8750,7 +8750,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -8805,7 +8805,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8853,7 +8853,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8862,7 +8862,7 @@
   {
     "id": 284,
     "cardNumber": "02-042",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -8901,7 +8901,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8949,7 +8949,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -8997,7 +8997,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -9052,7 +9052,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -9107,7 +9107,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9155,7 +9155,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9207,7 +9207,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9255,7 +9255,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9303,7 +9303,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9351,7 +9351,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9403,7 +9403,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -9451,7 +9451,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9503,7 +9503,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9555,7 +9555,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9607,7 +9607,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9659,7 +9659,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9711,7 +9711,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9763,7 +9763,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9807,7 +9807,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9842,7 +9842,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -9890,7 +9890,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9925,7 +9925,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -9977,7 +9977,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10029,7 +10029,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10081,7 +10081,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10140,7 +10140,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10188,7 +10188,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10223,7 +10223,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10272,7 +10272,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10302,7 +10302,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10339,7 +10339,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10369,7 +10369,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10398,7 +10398,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "≪装備≫〔常時〕\nこのカードを装備している「ハリー・ポッター」のカードは、〔速攻〕を得る。",
+    "text": "≪装備≫〔常時〕\nこのカードを装備している「Harry Potter」のカードは、〔速攻〕を得る。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [
@@ -10411,13 +10411,13 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
       {
         "id": 147,
-        "question": "02-074「ニンバス2000」を装備しているハリー・ポッターに02-074「ニンバス2000」を装備することはできますか。",
+        "question": "02-074「ニンバス2000」を装備しているHarry Potterに02-074「ニンバス2000」を装備することはできますか。",
         "answer": "元々装備している02-074「ニンバス2000」を捨て札にし、02-074「ニンバス2000」を装備することは可能です。同時に装備することはできません。\n詳しくは、オフィシャルルールマニュアルのP8の「Itemカード」をご覧ください。",
         "updatedAt": "2026-08-24"
       }
@@ -10448,13 +10448,13 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
       {
         "id": 147,
-        "question": "02-074「ニンバス2000」を装備しているハリー・ポッターに02-074「ニンバス2000」を装備することはできますか。",
+        "question": "02-074「ニンバス2000」を装備しているHarry Potterに02-074「ニンバス2000」を装備することはできますか。",
         "answer": "元々装備している02-074「ニンバス2000」を捨て札にし、02-074「ニンバス2000」を装備することは可能です。同時に装備することはできません。\n詳しくは、オフィシャルルールマニュアルのP8の「Itemカード」をご覧ください。",
         "updatedAt": "2026-08-24"
       },
@@ -10491,7 +10491,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10513,7 +10513,7 @@
     "mp": 1,
     "ap": null,
     "dp": null,
-    "text": "〔使用〕〔自分のメインフェイズ〕\nターン終了時まで、味方「ハーマイオニー・グレンジャー」のカード1枚までに+5/±0、味方「ロン・ウィーズリー」のカード1枚までに+5/±0、味方「ハリー・ポッター」のカード1枚までに+6/±0、そして最後に、味方「ネビル・ロングボトム」のカード1枚までに+1/±0する。",
+    "text": "〔使用〕〔自分のメインフェイズ〕\nターン終了時まで、味方「ハーマイオニー・グレンジャー」のカード1枚までに+5/±0、味方「ロン・ウィーズリー」のカード1枚までに+5/±0、味方「Harry Potter」のカード1枚までに+6/±0、そして最後に、味方「ネビル・ロングボトム」のカード1枚までに+1/±0する。",
     "parallel": false,
     "canAddToDeck": true,
     "tags": [],
@@ -10521,7 +10521,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10564,7 +10564,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10611,7 +10611,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10662,7 +10662,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10708,7 +10708,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [
@@ -10762,7 +10762,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10771,7 +10771,7 @@
   {
     "id": 204,
     "cardNumber": "02-003(holo)",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -10784,7 +10784,7 @@
     "mp": 1,
     "ap": 2,
     "dp": 3,
-    "text": "〔Pリンク「ハリー・ポッター」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
+    "text": "〔Pリンク「Harry Potter」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
     "parallel": true,
     "canAddToDeck": true,
     "tags": [
@@ -10810,7 +10810,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10819,7 +10819,7 @@
   {
     "id": 205,
     "cardNumber": "02-003a",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -10832,7 +10832,7 @@
     "mp": 1,
     "ap": 2,
     "dp": 3,
-    "text": "〔Pリンク「ハリー・ポッター」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
+    "text": "〔Pリンク「Harry Potter」〕〔自動〕〔エントリー〕\nデッキの上から10枚を見て、その中から「賢者の石」のカード1枚までを公開し、手札に移す。その後、デッキをシャッフルする。\n\n〔常時〕\n自分のMPフィールドにカードが6枚以上ある場合、このカードを、+2/+1する。",
     "parallel": true,
     "canAddToDeck": true,
     "tags": [
@@ -10858,7 +10858,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10906,7 +10906,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -10954,7 +10954,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11002,7 +11002,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11050,7 +11050,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11098,7 +11098,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11146,7 +11146,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11198,7 +11198,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11250,7 +11250,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11302,7 +11302,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11354,7 +11354,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11406,7 +11406,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11458,7 +11458,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11506,7 +11506,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11554,7 +11554,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11598,7 +11598,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11642,7 +11642,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11651,7 +11651,7 @@
   {
     "id": 231,
     "cardNumber": "02-012(holo)",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -11694,7 +11694,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11703,7 +11703,7 @@
   {
     "id": 232,
     "cardNumber": "02-012a",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -11746,7 +11746,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11755,7 +11755,7 @@
   {
     "id": 233,
     "cardNumber": "02-012b",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -11798,7 +11798,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11807,7 +11807,7 @@
   {
     "id": 235,
     "cardNumber": "02-013a",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -11820,7 +11820,7 @@
     "mp": null,
     "ap": 6,
     "dp": 6,
-    "text": "〔Pリンク「ハリー・ポッター」〕〔自動〕〔アタック〕〔ターン1回〕\n自分の決闘場に「ハリー・ポッター」のカードが4枚以上いる場合、相手キャラ1枚までを、ターン終了時まで、-4/-4する。",
+    "text": "〔Pリンク「Harry Potter」〕〔自動〕〔アタック〕〔ターン1回〕\n自分の決闘場に「Harry Potter」のカードが4枚以上いる場合、相手キャラ1枚までを、ターン終了時まで、-4/-4する。",
     "parallel": true,
     "canAddToDeck": true,
     "tags": [
@@ -11846,7 +11846,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11894,7 +11894,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11942,7 +11942,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -11990,7 +11990,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12038,7 +12038,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12090,7 +12090,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12142,7 +12142,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12194,7 +12194,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12242,7 +12242,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12294,7 +12294,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12346,7 +12346,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12394,7 +12394,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12438,7 +12438,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12473,7 +12473,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12482,7 +12482,7 @@
   {
     "id": 264,
     "cardNumber": "02-028a",
-    "cardName": "ハリー・ポッター",
+    "cardName": "Harry Potter",
     "cardType": {
       "id": 8,
       "value": "Character"
@@ -12525,7 +12525,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12577,7 +12577,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12629,7 +12629,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12659,7 +12659,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12694,7 +12694,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12724,7 +12724,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12754,7 +12754,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12797,7 +12797,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12844,7 +12844,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12895,7 +12895,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12934,7 +12934,7 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
@@ -12981,10 +12981,6843 @@
     "products": [
       {
         "id": 7,
-        "value": "ブースターパック／『ハリー・ポッターと賢者の石』 Part.2"
+        "value": "ブースターパック／『Harry Potterと賢者の石』 Part.2"
       }
     ],
     "qas": [],
     "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b1b101af-d5fa-416f-a80b-1f67a4148fd7.png"
+  },
+  {
+    "id": 187,
+    "cardNumber": "MP-003",
+    "cardName": "MPカード",
+    "cardType": {
+      "id": 13,
+      "value": "MPカード"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "ゲーム開始時、後攻のプレイヤーはMPカード1枚をMPフィールドに配置する。\r\nMPカードをゲームから取り除くことで1度だけコスト1を得る。",
+    "parallel": false,
+    "canAddToDeck": false,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5751f3b1-62f8-4c86-8a51-73b79467b319.png"
+  },
+  {
+    "id": 188,
+    "cardNumber": "MP-004",
+    "cardName": "MPカード",
+    "cardType": {
+      "id": 13,
+      "value": "MPカード"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "ゲーム開始時、後攻のプレイヤーはMPカード1枚をMPフィールドに配置する。\r\nMPカードをゲームから取り除くことで1度だけコスト1を得る。",
+    "parallel": false,
+    "canAddToDeck": false,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/de8b8bf0-aeb7-4dee-9c62-4877cc163d30.png"
+  },
+  {
+    "id": 189,
+    "cardNumber": "MP-005",
+    "cardName": "MPカード",
+    "cardType": {
+      "id": 13,
+      "value": "MPカード"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "ゲーム開始時、後攻のプレイヤーはMPカード1枚をMPフィールドに配置する。\r\nMPカードをゲームから取り除くことで1度だけコスト1を得る。",
+    "parallel": false,
+    "canAddToDeck": false,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/408759ba-364c-434d-aab3-bf1a77105aa6.png"
+  },
+  {
+    "id": 190,
+    "cardNumber": "MP-006",
+    "cardName": "MPカード",
+    "cardType": {
+      "id": 13,
+      "value": "MPカード"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "ゲーム開始時、後攻のプレイヤーはMPカード1枚をMPフィールドに配置する。\r\nMPカードをゲームから取り除くことで1度だけコスト1を得る。",
+    "parallel": false,
+    "canAddToDeck": false,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/698b78a6-dbd5-4ab6-9d9f-1fe2263e71b7.png"
+  },
+  {
+    "id": 320,
+    "cardNumber": "P-001",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク「ロン・ウィーズリー」〕〔自動〕〔アタック〕\r\nこのカードのAPより、低いAPを持つ相手キャラ1枚までを、休息状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/d26dc16c-74b7-418c-ae24-5f1a3bc0bb63.png"
+  },
+  {
+    "id": 321,
+    "cardNumber": "P-002",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔常時〕\r\nこのカードは、自分がMagicカードをプレイしたターンのみ、アタックとブロックをすることができる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/471c2037-aca8-41a2-a76f-f0d7d38e8339.png"
+  },
+  {
+    "id": 322,
+    "cardNumber": "P-003",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 6,
+    "dp": 7,
+    "text": "〔Pリンク「アルバス・ダンブルドア」〕〔自動〕〔エントリー〕\r\n味方の【教師】カード1枚までを、ターン終了時まで、+3/+3する。\r\n\r\n≪ブレイク≫相手キャラ1枚までを、休息状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9ac3032a-8642-43f4-8707-a17f059144a8.png"
+  },
+  {
+    "id": 323,
+    "cardNumber": "P-004",
+    "cardName": "ルビウス・ハグリッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク「ルビウス・ハグリッド」〕〔自動〕〔エントリー〕\r\n決闘場にいる、味方の【魔法生物】カード1枚までを、手札に戻す。\r\n\r\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a78653d9-796a-4c8b-ae6b-dd597f60ac7c.png"
+  },
+  {
+    "id": 324,
+    "cardNumber": "P-005",
+    "cardName": "ダドリー・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔Pリンク【ダーズリー家】〕〔常時〕〔相手のターン〕〔ターン1回〕\r\n相手がカードの効果によってカードを引いた場合、カードを1枚引く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/4ce0b885-6e50-4508-96de-d2caeca29566.png"
+  },
+  {
+    "id": 459,
+    "cardNumber": "P-006",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/d3b2cecc-0736-47bb-bd61-49af7db7ce02.png"
+  },
+  {
+    "id": 460,
+    "cardNumber": "P-007",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "≪ブレイク≫コスト2以下の相手キャラ1枚までを、ダウンさせる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/26bb261e-f9d2-499a-b5aa-739afb97193b.png"
+  },
+  {
+    "id": 461,
+    "cardNumber": "P-008",
+    "cardName": "セブルス・スネイプ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク【スリザリン】〕〔常時〕\nカードの効果によって、サポートフィールドにいる、相手キャラが捨て札になった場合、このカードを、ターン終了時まで、+3/+3する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/481fef32-ec20-4405-94f4-54c87d51b921.png"
+  },
+  {
+    "id": 462,
+    "cardNumber": "P-009",
+    "cardName": "ヴォルデモート卿（憑依）",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 6,
+    "dp": 6,
+    "text": "〔自動〕〔自分のターン終了時〕\n自分の決闘場に「クィリナス・クィレル」のカードがない場合、このカードを捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 26,
+        "value": "闇"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/719fa360-1734-480b-9339-f6540e448d5a.png"
+  },
+  {
+    "id": 463,
+    "cardNumber": "P-010",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔Pリンク【ダーズリー家】〕〔自動〕〔エントリー〕\nカードを1枚引く。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/006dc8b1-6084-4a5d-85e8-f8ab21505102.png"
+  },
+  {
+    "id": 327,
+    "cardNumber": "Pt001(AKASAKA)",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵\r\n味方キャラ1枚までを、この決闘中、+1/±0する。\r\n\r\n〔宣言〕〔相手のターン〕〔決闘中〕〔ゲーム中1回〕\r\n味方の【グリフィンドール】カード2枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/209822e0-cb15-4d48-8176-731ee8cc7136.png"
+  },
+  {
+    "id": 326,
+    "cardNumber": "Pt001(HARAJUKU)",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵\r\n味方キャラ1枚までを、この決闘中、+1/±0する。\r\n\r\n〔宣言〕〔相手のターン〕〔決闘中〕〔ゲーム中1回〕\r\n味方の【グリフィンドール】カード2枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/f7280a60-82bf-43c5-bb65-c36a83204339.png"
+  },
+  {
+    "id": 325,
+    "cardNumber": "Pt001(STT)",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵\r\n味方キャラ1枚までを、この決闘中、+1/±0する。\r\n\r\n〔宣言〕〔相手のターン〕〔決闘中〕〔ゲーム中1回〕\r\n味方の【グリフィンドール】カード2枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a3390816-75ee-43da-b0a6-72c4bfbb45bd.png"
+  },
+  {
+    "id": 328,
+    "cardNumber": "Pt002(MahouDokoro)",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 20,
+      "value": "P"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵\r\n味方キャラ1枚までを、この決闘中、+1/±0する。\r\n\r\n〔宣言〕〔相手のターン〕〔決闘中〕〔ゲーム中1回〕\r\n味方の【スリザリン】カード2枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 8,
+        "value": "プロモーションカード"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1e5208d2-fafb-48f0-96fd-90431c760543.png"
+  },
+  {
+    "id": 334,
+    "cardNumber": "03-001",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 13,
+      "value": "UR"
+    },
+    "cost": 10,
+    "mp": null,
+    "ap": 10,
+    "dp": 10,
+    "text": "〔自動〕〔ダウン〕〔ターン1回〕\nサポートフィールドにいる、このカードを、メインフィールドに移し、ターン終了時まで、このカードは、-10/±0され、〔挑発〕を得る。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 207,
+        "question": "自分のメインフィールドに03-001「ギルデロイ・ロックハート」がいるとき、相手が03-001以外のカードに対してアタックを宣言しました。03-067「ブラキアム・エンメンドー」の効果で03-001をダウンさせ、03-001の効果が発動した場合、相手のアタック対象は〔挑発〕を得た03-001に変更されますか？",
+        "answer": "いいえ。変更されません。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/2e1c7999-aa1d-41e9-addc-1feaa75977f7.png"
+  },
+  {
+    "id": 335,
+    "cardNumber": "03-002",
+    "cardName": "ルシウス・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 13,
+      "value": "UR"
+    },
+    "cost": 9,
+    "mp": null,
+    "ap": 9,
+    "dp": 9,
+    "text": "〔自動〕〔エントリー〕\nコスト1以下の相手キャラ全てを、ダウンさせる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/216d126b-4ab6-4112-a0cf-63dcf9404a55.png"
+  },
+  {
+    "id": 336,
+    "cardNumber": "03-003",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔連携〕：【クィディッチ】\n\n〔Pリンク【クィディッチ】〕〔常時〕\n【クィディッチ】カードの効果によって、このカードがデッキから公開されてデッキの下に移る場合、デッキの下に移す代わりに、決闘場か手札に移してもよい。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 170,
+        "question": "03-013「ハリー・ポッター」のようなデッキの上の複数枚を公開するカードの効果で、03-003「ハリー・ポッター」が2枚以上公開された場合、03-003「ハリー・ポッター」の効果を1枚ずつ解決することはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/aa887b21-8900-49f0-9448-77c288be36e3.png"
+  },
+  {
+    "id": 337,
+    "cardNumber": "03-004",
+    "cardName": "オリバー・ウッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": null,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕\nサポートフィールドにいる、コスト2以下の味方キャラ1枚までを、メインフィールドに移し、そのカードを、ターン終了時まで、+1/+1する。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/30a18463-d24a-4efd-9469-769e2e91dfb3.png"
+  },
+  {
+    "id": 338,
+    "cardNumber": "03-005",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔常時〕\nこのカードか味方キャラがサポートフィールドからメインフィールドに移った場合、味方キャラ1枚までを、ターン終了時まで、+2/+2する。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 206,
+        "question": "03-005「ロン・ウィーズリー」には「このカードか味方キャラ」という表記がありますが、S01-002「ハリー・ポッター」の効果「味方キャラ」には自身のカードを含みますか？",
+        "answer": "はい。自身を含みます。どちらの効果でも自身を選ぶことが可能です。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5e3cf4ba-a816-4413-82ce-174d51090a67.png"
+  },
+  {
+    "id": 339,
+    "cardNumber": "03-006",
+    "cardName": "フレッド・ウィーズリー＆ジョージ・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔速攻〕\n\n〔自動〕〔エントリー〕\nメインフィールドにいる、活動状態の味方キャラ1枚は、次の相手のターン終了時まで、アタックとブロックをすることができない。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 171,
+        "question": "03-006「フレッド・ウィーズリー＆ジョージ・ウィーズリー」の効果で、メインフィールドにこのカード以外の活動状態の味方キャラがいない場合、このカード自身を指定する必要がありますか。",
+        "answer": "はい。指定する必要があります。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 172,
+        "question": "03-006「フレッド・ウィーズリー＆ジョージ・ウィーズリー」をサポートフィールドに出し、そのターン中にメインフィールドに移した場合、このカードはアタックができますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 215,
+        "question": "03-006「フレッド・ウィーズリー＆ジョージ・ウィーズリー」の効果で、このターン以前にプレイしたMagicアイコンを持つキャラを指定した場合、そのキャラを休息状態にしてMagicカードのコストを支払うことはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-11-12"
+      },
+      {
+        "id": 224,
+        "question": "03-006「フレッド・ウィーズリー＆ジョージ・ウィーズリー」のカードがメインフィールドにある場合、01-041「フレッド・ウィーズリー」や01-042「ジョージ・ウィーズリー」のカードはコスト-2で出せますか？",
+        "answer": "いいえ、コスト-2では出せません。",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/66bccedc-bb03-47b3-bce9-868ede7eb9dd.png"
+  },
+  {
+    "id": 340,
+    "cardNumber": "03-007",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ハーマイオニー・グレンジャー」〕〔自動〕〔エントリー〕\n自分の捨て札からMagicカード2枚をデッキの下に移し、元々のAPが4以下のキャラ1枚までを、ダウンさせる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 173,
+        "question": "03-007「ハーマイオニー・グレンジャー」の効果で、自分の捨て札からMagicカード2枚をデッキの下に移す場合、任意の順番で戻すことはできますか。また、その順番を相手に公開する必要はありますか。",
+        "answer": "はい。任意の順番で戻すことができます。また、その順番を相手に公開する必要はありません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 219,
+        "question": "03-007「ハーマイオニー・グレンジャー」は味方の元々のAP4以下のキャラをダウンさせることはできますか。",
+        "answer": "はい。味方と相手のキャラ両方から選ぶことが可能です。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/bcbf3038-4f8a-4a8f-a341-7a027d1fa6b9.png"
+  },
+  {
+    "id": 341,
+    "cardNumber": "03-008",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔速攻〕\n\n〔Pリンク【クィディッチ】〕〔自動〕〔エントリー〕\n自分のメインフィールドに【スリザリン】カードが3枚以上ある場合、コスト4以下の相手キャラ1枚までを、休息状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/d9651705-09ab-4240-8766-f90d94c0b4ed.png"
+  },
+  {
+    "id": 342,
+    "cardNumber": "03-009",
+    "cardName": "ビンセント・クラッブ＆グレゴリー・ゴイル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 4,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔アタック〕\n次のうちから1つを選ぶ。\n・カードを1枚引き、手札1枚を捨て札にする。\n・相手キャラ1枚までを、ターン終了時まで、-2/-2する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/e592df48-6be3-4b15-9a13-d9cb533ff3b3.png"
+  },
+  {
+    "id": 343,
+    "cardNumber": "03-010",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 7,
+    "dp": 7,
+    "text": "〔Pリンク【教師】〕〔自動〕〔エントリー〕\nデッキの上から7枚を見て、カード名が異なるMagicカードを3枚まで公開し、手札に移す。その後、デッキをシャッフルする。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9c2ceded-18d9-412a-acf7-e139dc15e43b.png"
+  },
+  {
+    "id": 344,
+    "cardNumber": "03-011",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 7,
+    "dp": 9,
+    "text": "〔常時〕\n相手のメインフィールドのキャラ1枚につき、このカードを、-2/-2する。\n\n〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕〔ターン1回〕\nこのカードが決闘で相手のキャラをダウンさせた場合、カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 216,
+        "question": "パートナーがPt015「ギルデロイ・ロックハート」で、03-011「ギルデロイ・ロックハート」、03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」がメインフィールドにいる状態です。\n03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」のカード2枚のアタックで相手キャラを決闘でダウンさせました。\nこの場合、アタックに参加した03-025「ギルデロイ・ロックハート」は自身で効果を、03-056「スーザン・ボーンズ」の決闘に勝利した結果をパートナー効果で03-011「ギルデロイ・ロックハート」に移すことは可能ですか。",
+        "answer": "はい。可能です。ただし、03-025「ギルデロイ・ロックハート」自身の効果を発動した後に、その決闘の結果を03-011「ギルデロイ・ロックハート」に移すことはできません。",
+        "updatedAt": "2026-11-12"
+      },
+      {
+        "id": 228,
+        "question": "【2人チーム対戦交流会のルールについて】\n03-011「ギルデロイ・ロックハート」の「相手のメインフィールドのキャラ1枚につき、このカードを、-2/-2する。」の効果につきまして、参照するのは相手チームのメインフィールドの合計ですか？",
+        "answer": "はい、参照するのは相手チームのメインフィールドの合計です。（最大6枚を参照）",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/564da005-8f23-41a3-a3ff-6e321173b215.png"
+  },
+  {
+    "id": 345,
+    "cardNumber": "03-012",
+    "cardName": "ダドリー・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 3,
+    "dp": 4,
+    "text": "〔挑発〕\n\n〔Pリンク【ダーズリー家】〕〔自動〕〔エントリー〕\nコスト5以下の相手キャラ1枚までを、手札に戻す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/f55346fb-1415-4e1a-b82f-5ef24c5acb24.png"
+  },
+  {
+    "id": 346,
+    "cardNumber": "03-013",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕/〔アタック〕\nデッキの上から4枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開したカードが全て【クィディッチ】の場合、カードを2枚引き、手札2枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 170,
+        "question": "03-013「ハリー・ポッター」のようなデッキの上の複数枚を公開するカードの効果で、03-003「ハリー・ポッター」が2枚以上公開された場合、03-003「ハリー・ポッター」の効果を1枚ずつ解決することはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 214,
+        "question": "自分の手札が0枚の時、03-013「ハリー・ポッター」の「カードを2枚引き、手札2枚を捨て札にする。」を発動し、デッキにある表向きの02-033｢金のスニッチ｣を引いた場合の処理はどうなりますか。",
+        "answer": "デッキ内に表向きであった02-033「金のスニッチ」を捨て札にして、相手に1ダメージを与えます。ダメージを受けた相手はライフを公開し、公開したライフの処理を行います。\n次に03-013「ハリー・ポッター」の「手札2枚を捨て札にする。」を処理するのですが、この時に手札が1枚の場合、「手札2枚を捨て札にする。」が実行できないため、手札を捨てずに処理を終了します。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/00f92948-6cd7-48dd-aab8-6d216817f049.png"
+  },
+  {
+    "id": 347,
+    "cardNumber": "03-014",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕/〔ダウン〕\nデッキの上から4枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開したカードが全て【クィディッチ】の場合、コスト4以下の相手キャラ1枚までは、次の自分のターン開始時まで、アタックできない。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 225,
+        "question": "03-014「ハリー・ポッター」の「コスト4以下の相手キャラ1枚までは、次の自分のターン開始時まで、アタックできない。」の効果は、いつまで適用されますか。",
+        "answer": "03-014「ハリー・ポッター」を使用する側のプレイヤーの、次のターン開始時まで、対象になったキャラはアタックできません。",
+        "updatedAt": "2026-11-25"
+      },
+      {
+        "id": 227,
+        "question": "03-014「ハリー・ポッター」のエントリーで「コスト4以下の相手キャラ1枚までは、次の自分のターン開始時まで、アタックできない。」の効果で相手キャラAを選択し、更にその後キャラAをダウンさせました。\n次のターン、相手がキャラAを復帰させた場合、キャラAでアタックすることは可能ですか。",
+        "answer": "いいえ、アタックできません。",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/21d7d9b7-278f-43ad-9757-4e3245727c93.png"
+  },
+  {
+    "id": 348,
+    "cardNumber": "03-015",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔自分のターン終了時〕\nコスト1以下の味方キャラ1枚までを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fe607dbf-4ae5-4097-a1d8-5cf0ea6c4679.png"
+  },
+  {
+    "id": 349,
+    "cardNumber": "03-016",
+    "cardName": "マーカス・フリント",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク【クィディッチ】〕〔自動〕〔エントリー〕\nデッキの上から1枚を見て、その中から【スリザリン】カード1枚までを公開し、手札に移す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/224f69a8-e46e-4328-9d87-5f730b48c614.png"
+  },
+  {
+    "id": 350,
+    "cardNumber": "03-017",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔自分のターン終了時〕\nこのターン中、このカードが他のカードとアタックしていた場合、このカードを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/6359cf83-4f1f-4522-8701-f19552cd7846.png"
+  },
+  {
+    "id": 351,
+    "cardNumber": "03-018",
+    "cardName": "アーサー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔自動〕〔自分のターン終了時〕\nサポートフィールドにいる名称に「ウィーズリー」を含むコスト3以下の味方キャラ1枚と、メインフィールドにいる名称に「ウィーズリー」を含む味方キャラ1枚を入れ替えてもよい。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 9,
+        "value": "魔法使い"
+      },
+      {
+        "id": 27,
+        "value": "魔法省"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1168a67b-d763-42f6-abe2-1d653c1b255e.png"
+  },
+  {
+    "id": 352,
+    "cardNumber": "03-019",
+    "cardName": "モリー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\nデッキの上から3枚を見て、その中から名称に「ウィーズリー」を含むコスト3以下のカード1枚までを公開し、サポートフィールドに出す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fe6e79c6-8252-40d2-939d-a601709aa45b.png"
+  },
+  {
+    "id": 353,
+    "cardNumber": "03-020",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク「アルバス・ダンブルドア」〕〔常時〕\n自分の手札にあるコスト6以上の【教師】カードは、コスト-1を得る。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 174,
+        "question": "03-020「アルバス・ダンブルドア」が自分のメインフィールドにいるとき、Pt006「アルバス・ダンブルドア」の〔宣言〕を使用した場合、次にプレイする自分の手札にあるコスト6の【教師】カードのコストはいくつになりますか。",
+        "answer": "コスト4になります。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b7dd9e81-5a72-4a73-9797-cc7c95022b0d.png"
+  },
+  {
+    "id": 354,
+    "cardNumber": "03-021",
+    "cardName": "ミネルバ・マクゴナガル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔自動〕〔エントリー〕\n自分の捨て札にある、Magicカード1枚までを、手札に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/205a9a25-9ef8-4fbf-9e4d-8368d20d91a4.png"
+  },
+  {
+    "id": 355,
+    "cardNumber": "03-022",
+    "cardName": "セブルス・スネイプ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 6,
+    "dp": 7,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔エントリー〕\nサポートフィールドにいる、相手キャラ1枚までを、捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a9482678-9bbe-4f01-bb9b-b91403bf6b99.png"
+  },
+  {
+    "id": 356,
+    "cardNumber": "03-023",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 6,
+    "dp": 6,
+    "text": "〔自動〕〔アタック〕〔ターン1回〕\nメインフィールドにいる、味方「ギルデロイ・ロックハート」のカード1枚を休息状態にし、このカードを活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/20fb6707-1e7b-4e6b-b336-ac25d1b3a207.png"
+  },
+  {
+    "id": 357,
+    "cardNumber": "03-024",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔自動〕〔自分のターン終了時〕\n味方キャラ1枚までを活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/e9d2dab7-4cba-4a3a-b3ab-535088857e03.png"
+  },
+  {
+    "id": 358,
+    "cardNumber": "03-025",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 3,
+    "text": "〔挑発〕\n\n〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕〔ターン1回〕\nこのカードが決闘で相手のキャラをダウンさせた場合、コスト4以下の味方キャラ1枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 216,
+        "question": "パートナーがPt015「ギルデロイ・ロックハート」で、03-011「ギルデロイ・ロックハート」、03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」がメインフィールドにいる状態です。\n03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」のカード2枚のアタックで相手キャラを決闘でダウンさせました。\nこの場合、アタックに参加した03-025「ギルデロイ・ロックハート」は自身で効果を、03-056「スーザン・ボーンズ」の決闘に勝利した結果をパートナー効果で03-011「ギルデロイ・ロックハート」に移すことは可能ですか。",
+        "answer": "はい。可能です。ただし、03-025「ギルデロイ・ロックハート」自身の効果を発動した後に、その決闘の結果を03-011「ギルデロイ・ロックハート」に移すことはできません。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/76c94233-d3f1-45c8-bba4-ae2450c67201.png"
+  },
+  {
+    "id": 359,
+    "cardNumber": "03-026",
+    "cardName": "ルビウス・ハグリッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ルビウス・ハグリッド」〕〔自動〕〔エントリー〕/〔アタック〕\nカードを1枚引き、手札1枚を捨て札にする。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/f217bac8-6ca0-487d-b761-627f58126e30.png"
+  },
+  {
+    "id": 360,
+    "cardNumber": "03-027",
+    "cardName": "フォークス",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 2,
+    "text": "〔宣言〕〔自分のメインフェイズ〕\n自分のMPフィールドにカードが4枚以上あり、このカードが捨て札にある時に宣言できる。このカードをサポートフィールドに出す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 17,
+        "value": "魔法生物"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/38c5de06-24c0-4d11-a2a6-5a4a54a691d9.png"
+  },
+  {
+    "id": 361,
+    "cardNumber": "03-028",
+    "cardName": "ルシウス・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\nデッキの上から1枚を、裏向きでこのカードの下に重ねる。\n\n〔宣言〕〔自分のメインフェイズ〕\n味方キャラの下にある裏向きのカードを1枚捨て札にし、相手キャラ1枚までを、ターン終了時まで、-1/-1する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/c9ef031b-8a6b-4e84-929d-df5e51b2ee5a.png"
+  },
+  {
+    "id": 362,
+    "cardNumber": "03-029",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 4,
+    "text": "〔Pリンク「バーノン・ダーズリー」〕〔自動〕〔アタック〕\n相手の【魔法使い】と【魔女】のカード全てを、ターン終了時まで、-1/-1する。\n\n≪ブレイク≫相手は、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 221,
+        "question": "03-029「バーノン・ダーズリー」の効果は、02₋075「透明マント」を装備しているキャラクターも対象になりますか。",
+        "answer": "はい。対象になります。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1a4510c9-c3d2-4ce6-8e23-a2ee681512a8.png"
+  },
+  {
+    "id": 363,
+    "cardNumber": "03-030",
+    "cardName": "ペチュニア・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔Pリンク「バーノン・ダーズリー」〕〔自動〕〔エントリー〕/〔アタック〕\n相手のMPフィールドのカード1枚を指定する。指定したカードは次の相手のスタンバイフェイズに活動状態にできない。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9ffb35b9-eeb2-4e20-84d9-f848356f8e30.png"
+  },
+  {
+    "id": 364,
+    "cardNumber": "03-031",
+    "cardName": "ドビー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 2,
+    "text": "≪サポーター≫\n〔自動〕〔エントリー〕\nサポートフィールドにいる、元々のAP1以下の相手キャラ1枚またはコスト1の相手カード1枚までを、捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 17,
+        "value": "魔法生物"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 204,
+        "question": "03-031\t「ドビー」は、メインフィールドにあるコスト1の相手カード1枚までを、捨て札にすることはできますか。",
+        "answer": "いいえ。03-031「ドビー」が捨て札にできるのは、「サポートフィールドにいる元々のAP1以下の相手キャラ1枚」または「サポートフィールドにあるコスト1の相手カード1枚」のみになります。",
+        "updatedAt": "2026-10-23"
+      },
+      {
+        "id": 226,
+        "question": "03-031\t「ドビー」の「コスト1の相手カード1枚までを、捨て札にする。」は、コストが下がってコスト1になったキャラも対象にできますか。",
+        "answer": "はい、可能です。",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/be1081ed-d25c-4d17-b9c4-440e54fb33fe.png"
+  },
+  {
+    "id": 365,
+    "cardNumber": "03-032",
+    "cardName": "エクスペリアームス",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n次のうちから2つまでを選ぶ。\n・≪装備≫を持つ相手のItemカード1枚までを、捨て札にする。\n・相手の手札が4枚以上ある場合、相手の手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 175,
+        "question": "03-032「エクスペリアームス」の効果は、片方の効果を2回選ぶことはできますか。",
+        "answer": "いいえ。できません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 176,
+        "question": "03-032「エクスペリアームス」の効果で、「・相手の手札が4枚以上ある場合、相手の手札1枚を捨て札にする。」を選択した場合、捨て札にするカードはどのように選びますか。",
+        "answer": "03-032「エクスペリアームス」をプレイしたプレイヤーが、相手プレイヤーの手札を無作為に1枚選択し、捨て札にします。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 230,
+        "question": "【2人チーム対戦交流会のルールについて】\n03-032\t「エクスペリアームス」の「・相手の手札が4枚以上ある場合、相手の手札1枚を捨て札にする。」の効果で、相手チームの両方の手札を捨てさせることはできますか。",
+        "answer": "いいえ、「相手の手札1枚」は、いずれかのプレイヤーのいずれかの手札1枚を対象とします。この場合、手札が4枚以上あるプレイヤー1名の手札1枚を対象とし、捨て札にします。",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/ad2a7ed2-d511-4ce4-9be3-d14f9f58f69f.png"
+  },
+  {
+    "id": 366,
+    "cardNumber": "03-033",
+    "cardName": "リクタスセンプラ",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n元々のコストが4以下の相手キャラ1枚までを、手札に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fb3832f5-aef2-4440-a6a7-00f4f4e4e925.png"
+  },
+  {
+    "id": 367,
+    "cardNumber": "03-034",
+    "cardName": "エヴァーテ・スタティム",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\nコスト2以下の相手キャラ1枚までを、ダウンさせる。\n\n≪ブレイク≫このカードを、無償で使用できる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/64a448ff-1afb-4f57-baf6-ac9a57ff7d4d.png"
+  },
+  {
+    "id": 368,
+    "cardNumber": "03-035",
+    "cardName": "サーペンソーティア",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔決闘中〕\n「蛇」のトークンカード1枚までを、自分の決闘場に出す。\n\n≪ブレイク≫このカードを、無償で使用できる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 177,
+        "question": "メインフィールドが上限枚数に達している状態で03-035「サーペンソーティア」を使用し、決闘中の味方キャラを捨て札に移して「蛇」トークンを出した場合、行われている決闘はどうなりますか。",
+        "answer": "決闘を行っていた味方キャラが捨て札に置かれた時点で、決闘は中断されます。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/8916e2b2-a2dc-4821-bdb4-860e5f0a4f5f.png"
+  },
+  {
+    "id": 369,
+    "cardNumber": "03-036",
+    "cardName": "決闘クラブ",
+    "cardType": {
+      "id": 12,
+      "value": "Event"
+    },
+    "rarity": {
+      "id": 17,
+      "value": "R"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔使用〕〔自分のメインフェイズ〕\nメインフィールドにいる活動状態の味方のキャラ1枚を休息状態にし、メインフィールドにいる相手のキャラ1枚と決闘させ、味方のキャラがアタックしたものとして勝敗判定を行う。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 179,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、アタックを受ける側のプレイヤーは、他のキャラでブロックすることはできますか。",
+        "answer": "いいえ。できません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 180,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、〔決闘中〕効果の使用タイミングはありますか。",
+        "answer": "いいえ。ありません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 181,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、アタックを受けたキャラが持つ〔反撃〕は発動しますか。",
+        "answer": "はい。〔反撃〕が発動します。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 182,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、〔アタック〕の効果は発動しますか。",
+        "answer": "いいえ、発動しません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 183,
+        "question": "03-036「決闘クラブ」の効果で、「味方のキャラがアタックしたものとして」の「味方のキャラ」とは、最初に休息状態にした味方キャラのことですか。",
+        "answer": "はい。休息状態にした味方キャラがアタックしたものとして勝敗判定を行います。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 208,
+        "question": "03-036「決闘クラブ」の効果で、このターン中にプレイした味方キャラを選択することはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-11-12"
+      },
+      {
+        "id": 209,
+        "question": "03-036「決闘クラブ」の効果で、「アタックできない」効果を持つ味方キャラを選択することはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-11-12"
+      },
+      {
+        "id": 218,
+        "question": "「メインフィールドにいる相手のキャラ1枚と決闘」する効果が発動したとき、活動状態の相手キャラを対象にすることができますか。",
+        "answer": "はい。特に指定がない限り、活動状態でも対象に指定できます。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fd1f4be1-b8bf-474c-9d41-a0250d87215d.png"
+  },
+  {
+    "id": 370,
+    "cardNumber": "03-037",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\n自分のデッキに表向きのカードがある場合、カードを2枚引き、手札1枚を捨て札にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fcf31b04-66bd-413e-bde4-14493506082f.png"
+  },
+  {
+    "id": 371,
+    "cardNumber": "03-038",
+    "cardName": "オリバー・ウッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 6,
+    "dp": 3,
+    "text": "〔反撃〕\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/495c45e1-a339-421c-b9c7-f3c2e28112f1.png"
+  },
+  {
+    "id": 372,
+    "cardNumber": "03-039",
+    "cardName": "ケイティ・ベル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 0,
+    "dp": 4,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕/〔アタック〕\nデッキの上から4枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開した【クィディッチ】カード1枚につき、ターン終了時まで、このカードを、+1/±0する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/47fd5f45-2138-4b7d-8e5a-8367037745bd.png"
+  },
+  {
+    "id": 373,
+    "cardNumber": "03-040",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク【スリザリン】〕〔エントリー〕\n味方の【クィディッチ】カード全てを、このターン終了時、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 203,
+        "question": "03-040\t「ドラコ・マルフォイ」の〔エントリー〕は〔自動〕〔エントリー〕と同じ処理でしょうか。",
+        "answer": "はい。〔自動〕〔エントリー〕と同じ処理になります。",
+        "updatedAt": "2026-10-23"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a95c4efc-a8bb-4e03-9d50-087aef82fb36.png"
+  },
+  {
+    "id": 374,
+    "cardNumber": "03-041",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\n味方の【クィディッチ】カード1枚までを、ターン終了時まで、+2/+2する。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b7445f59-9a77-4f82-98e9-0d8164580389.png"
+  },
+  {
+    "id": 375,
+    "cardNumber": "03-042",
+    "cardName": "エイドリアン・ピュシー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【スリザリン】〕〔常時〕\n手札にある場合、メインフィールドにいる味方の【クィディッチ】キャラ1枚につき、コスト-1を得る。\n\n≪ブレイク≫相手キャラ1枚までを、休息状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1f34560c-a968-42ad-bd50-04ceb5f214e5.png"
+  },
+  {
+    "id": 376,
+    "cardNumber": "03-043",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔常時〕\nメインフィールドにいる、このカードは、コスト+1を得る。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/e60ff389-9477-47c2-9212-6e58d15bebe1.png"
+  },
+  {
+    "id": 377,
+    "cardNumber": "03-044",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 1,
+    "dp": 2,
+    "text": "〔自動〕〔ダウン〕\n名称に「ウィーズリー」を含む味方キャラ1枚までを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/16bb64d3-3db3-4e52-8dd9-fc5c337625d2.png"
+  },
+  {
+    "id": 378,
+    "cardNumber": "03-045",
+    "cardName": "フレッド・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "≪ブレイク≫サポートフィールドにいる、名称に「ウィーズリー」を含む味方キャラ1枚までを、メインフィールドに移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/ae360c8a-c655-4c04-8658-521a1ed38294.png"
+  },
+  {
+    "id": 379,
+    "cardNumber": "03-046",
+    "cardName": "ジョージ・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 5,
+    "dp": 3,
+    "text": "≪ブレイク≫サポートフィールドにいる、名称に「ウィーズリー」を含む味方キャラ1枚までを、メインフィールドに移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/edcec393-de1b-403e-9d39-fd8c752906fc.png"
+  },
+  {
+    "id": 380,
+    "cardNumber": "03-047",
+    "cardName": "ジニー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔自動〕〔エントリー〕\nデッキの上から5枚を見て、その中からEventカード1枚までを公開し、手札に移す。手札に移した場合、手札1枚を捨て札にする。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/22de973f-d679-4740-95de-f76aa5e85093.png"
+  },
+  {
+    "id": 381,
+    "cardNumber": "03-048",
+    "cardName": "パーシー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "≪サポーター≫\n〔自動〕〔エントリー〕\n名称に「ウィーズリー」を含む味方キャラ1枚までを、ターン終了時まで、+2/+2する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5f375058-cdaa-4317-8d53-9bf98d16cba7.png"
+  },
+  {
+    "id": 382,
+    "cardNumber": "03-049",
+    "cardName": "コリン・クリービー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク【グリフィンドール】〕〔宣言〕〔自分のメインフェイズ〕②\nこのカードがMPフィールドにある場合のみ宣言できる。このカードをMPフィールドからメインフィールドに移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 184,
+        "question": "03-049「コリン・クリービー」の効果を使用する場合、MPフィールドにあるこのカード自身を②の支払いに使用できますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 185,
+        "question": "03-049「コリン・クリービー」の効果で、MPフィールドに休息状態で置かれているこのカードをメインフィールドに移す場合、活動状態で出ますか。",
+        "answer": "はい。活動状態で出ます。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 212,
+        "question": "MPフィールドから決闘場にカードを移す場合、また決闘場からMPフィールドにカードを移す場合、カードは活動状態で移りますか。",
+        "answer": "はい。特に指定が無い場合、どちらの場合でも活動状態で移ります。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/26b147b1-bf8a-4534-9802-1a3d1a900647.png"
+  },
+  {
+    "id": 383,
+    "cardNumber": "03-050",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 3,
+    "text": "〔宣言〕〔自分のメインフェイズ〕〔ターン1回〕①\n相手キャラ1枚までを、ターン終了時まで、コスト-1する。\n\n≪ブレイク≫コスト2以下の相手キャラ1枚までを、ダウンさせる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/dbc2736b-2d25-4f72-ba51-69ccfd3c5d00.png"
+  },
+  {
+    "id": 384,
+    "cardNumber": "03-051",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 4,
+    "dp": 3,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔自動〕〔エントリー〕\nメインフィールドにいるこのカードと、メインフィールドにいる相手キャラ1枚までを、決闘させ、このカードがアタックしたものとして勝敗判定を行う。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 179,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、アタックを受ける側のプレイヤーは、他のキャラでブロックすることはできますか。",
+        "answer": "いいえ。できません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 180,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、〔決闘中〕効果の使用タイミングはありますか。",
+        "answer": "いいえ。ありません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 181,
+        "question": "「キャラがアタックしたものとして勝敗判定を行う」効果が発動したとき、アタックを受けたキャラが持つ〔反撃〕は発動しますか。",
+        "answer": "はい。〔反撃〕が発動します。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 211,
+        "question": "03-051「ハリー・ポッター」の効果を使用した場合、決闘を行ったカードは休息状態になりますか。",
+        "answer": "いいえ。なりません",
+        "updatedAt": "2026-11-12"
+      },
+      {
+        "id": 218,
+        "question": "「メインフィールドにいる相手のキャラ1枚と決闘」する効果が発動したとき、活動状態の相手キャラを対象にすることができますか。",
+        "answer": "はい。特に指定がない限り、活動状態でも対象に指定できます。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/4603ce34-0457-4980-868f-5190b3888535.png"
+  },
+  {
+    "id": 385,
+    "cardNumber": "03-052",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔宣言〕〔自分のメインフェイズ〕①\nコスト3以下の味方の【グリフィンドール】カード1枚までを、ターン終了時まで、+3/±0する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/37e04126-6f16-4569-b769-b24c0fb38621.png"
+  },
+  {
+    "id": 386,
+    "cardNumber": "03-053",
+    "cardName": "セブルス・スネイプ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\nコスト4以下の相手キャラ1枚までを、休息状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/6dd401a1-bd97-435c-bcdc-2371969b3b7a.png"
+  },
+  {
+    "id": 387,
+    "cardNumber": "03-054",
+    "cardName": "ポモーナ・スプラウト",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔自動〕〔エントリー〕\n自分が次にプレイする「マンドレイク」のカード1枚は、コスト-2を得る。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 20,
+        "value": "ハッフルパフ"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/50d4ae27-2ec3-4ec8-9a0b-1f279e422dcc.png"
+  },
+  {
+    "id": 388,
+    "cardNumber": "03-055",
+    "cardName": "モリー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕\nこのカードは、+1/±0され、〔突進〕を得る。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/03a1f682-1f23-4ac1-b911-51a1b20fdd46.png"
+  },
+  {
+    "id": 389,
+    "cardNumber": "03-056",
+    "cardName": "スーザン・ボーンズ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔常時〕\n自分のメインフィールドに「ギルデロイ・ロックハート」のカードがいる場合、このカードを、+3/±0する。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 20,
+        "value": "ハッフルパフ"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 216,
+        "question": "パートナーがPt015「ギルデロイ・ロックハート」で、03-011「ギルデロイ・ロックハート」、03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」がメインフィールドにいる状態です。\n03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」のカード2枚のアタックで相手キャラを決闘でダウンさせました。\nこの場合、アタックに参加した03-025「ギルデロイ・ロックハート」は自身で効果を、03-056「スーザン・ボーンズ」の決闘に勝利した結果をパートナー効果で03-011「ギルデロイ・ロックハート」に移すことは可能ですか。",
+        "answer": "はい。可能です。ただし、03-025「ギルデロイ・ロックハート」自身の効果を発動した後に、その決闘の結果を03-011「ギルデロイ・ロックハート」に移すことはできません。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/74e97aae-feed-42b9-af22-29648f7ba4d7.png"
+  },
+  {
+    "id": 390,
+    "cardNumber": "03-057",
+    "cardName": "ポピー・ポンフリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 1,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕⑤\nサポートフィールドにいる、味方の【ホグワーツ】カード1枚までを、メインフィールドに移す。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/e65c971a-9e0b-4fa2-b81d-4a0a0da7d9b1.png"
+  },
+  {
+    "id": 391,
+    "cardNumber": "03-058",
+    "cardName": "アーガス・フィルチ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 5,
+    "dp": 6,
+    "text": "〔自動〕〔エントリー〕\n相手の「ハリー・ポッター」のカード1枚までを、ターン終了時まで、-6/-6する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/8a962c03-92d3-45dc-a82c-44140094f795.png"
+  },
+  {
+    "id": 392,
+    "cardNumber": "03-059",
+    "cardName": "ピクシー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 1,
+    "dp": 1,
+    "text": "〔自動〕〔エントリー〕\n自分の手札1枚を捨て札にし、相手は手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 17,
+        "value": "魔法生物"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 186,
+        "question": "03-059「ピクシー」の効果は、自分または相手の手札が0枚の場合に使うことができますか。",
+        "answer": "自分の手札が0枚の場合、効果は発動しません。自分の手札が1枚以上かつ相手の手札が0枚の場合、自分だけが手札を1枚捨てます。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 229,
+        "question": "【2人チーム対戦交流会のルールについて】\n03-059「ピクシー」の「自分の手札1枚を捨て札にし、相手は手札1枚を捨て札にする。」の効果は、相手チームの両方が手札を捨てる必要がありますか？",
+        "answer": "はい、カードに「相手は」と記載されている場合、相手チームの両方が対象となります。",
+        "updatedAt": "2026-11-25"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5a4c9c22-cd86-4c71-abbe-7b1d907ef582.png"
+  },
+  {
+    "id": 393,
+    "cardNumber": "03-060",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔自動〕〔エントリー〕\n自分の手札から「ハリー・ポッター」のカード1枚までを、捨て札にする。捨て札にした場合、自分が次にプレイする【マグル】カード1枚は、コスト-4を得る。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/3a90904c-b39c-43b9-b560-68e9c30861c6.png"
+  },
+  {
+    "id": 394,
+    "cardNumber": "03-061",
+    "cardName": "ペチュニア・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 3,
+    "text": "〔宣言〕〔自分のメインフェイズ〕⤵\n自分が次にプレイするコスト3以上の【マグル】カード1枚は、コスト-1を得る。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 187,
+        "question": "03-061「ペチュニア・ダーズリー」の効果と、03-062「ダドリー・ダーズリー」の効果が発動しているとき、次にプレイするコスト3の【マグル】カードのコストはいくつになりますか。",
+        "answer": "コスト1になります。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 188,
+        "question": "03-061「ペチュニア・ダーズリー」の効果を使用した状態で、01-063「バーノン・ダーズリー」の〔アタック〕効果が発動したとき、手札にあるコスト3の【マグル】キャラを出せますか。",
+        "answer": "いいえ。出せません。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9aca66a9-cee4-4356-9e2c-d309ac3ee75d.png"
+  },
+  {
+    "id": 395,
+    "cardNumber": "03-062",
+    "cardName": "ダドリー・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 2,
+    "text": "〔自動〕〔アタック〕\n自分が次にプレイする【マグル】カード1枚は、コスト-1を得る。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 187,
+        "question": "03-061「ペチュニア・ダーズリー」の効果と、03-062「ダドリー・ダーズリー」の効果が発動しているとき、次にプレイするコスト3の【マグル】カードのコストはいくつになりますか。",
+        "answer": "コスト1になります。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/ec647d3a-a184-4d9b-8a4c-f89c52692007.png"
+  },
+  {
+    "id": 396,
+    "cardNumber": "03-063",
+    "cardName": "メイソン夫妻",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 1,
+    "dp": 1,
+    "text": "≪サポーター≫\n〔Pリンク【ダーズリー家】〕〔自動〕〔自分のターン終了時〕\n味方の【マグル】カード2枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a28ec08f-ece9-49a1-9c60-cf9a62d3d42e.png"
+  },
+  {
+    "id": 397,
+    "cardNumber": "03-064",
+    "cardName": "フィニート・インカンターテム",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔決闘中〕\nこのターンの終了時まで、キャラ1枚までは、元々のAPとDPになり、APとDPは変化しない。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/4df40ac0-b911-4096-9086-e0738d93bc41.png"
+  },
+  {
+    "id": 398,
+    "cardNumber": "03-065",
+    "cardName": "イモビラス",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n相手のMPフィールドのカード1枚までを、手札に移す。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/99449611-2269-4f5b-9676-ae50de313404.png"
+  },
+  {
+    "id": 399,
+    "cardNumber": "03-066",
+    "cardName": "スラグラス・エルクト",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n相手は「ナメクジ」のトークンカード1枚を、相手メインフィールドに出す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 189,
+        "question": "03-066「スラグラス・エルクト」を使用した場合、使用したプレイヤーのメインフィールドに「ナメクジ」のトークンカードが出ますか。",
+        "answer": "はい。使用したプレイヤーのメインフィールドに「ナメクジ」のトークンカードが出ます。また、メインフィールドが上限枚数に達している場合、相手が捨て札にするカードを選びます。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/29ad9c74-c433-4ff5-905e-190b99b886ee.png"
+  },
+  {
+    "id": 400,
+    "cardNumber": "03-067",
+    "cardName": "ブラキアム・エンメンドー",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔相手のターン〕〔決闘中〕\n味方キャラ1枚までを活動状態にする。自分の決闘場に「ギルデロイ・ロックハート」のカードがいる場合、味方キャラ1枚を活動状態にする代わりにダウンさせる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 190,
+        "question": "03-067「ブラキアム・エンメンドー」の効果で、決闘中の味方キャラがダウンした場合、行われている決闘はどうなりますか。",
+        "answer": "決闘を行っていた味方キャラがダウンした時点で、決闘の処理は中断されます。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 207,
+        "question": "自分のメインフィールドに03-001「ギルデロイ・ロックハート」がいるとき、相手が03-001以外のカードに対してアタックを宣言しました。03-067「ブラキアム・エンメンドー」の効果で03-001をダウンさせ、03-001の効果が発動した場合、相手のアタック対象は〔挑発〕を得た03-001に変更されますか？",
+        "answer": "いいえ。変更されません。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/c425d4d9-0b6c-4cde-9e4b-311a50d756a8.png"
+  },
+  {
+    "id": 401,
+    "cardNumber": "03-068",
+    "cardName": "隠れ穴",
+    "cardType": {
+      "id": 9,
+      "value": "Location"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔宣言〕〔自分のメインフェイズ〕③〈手札1枚を捨て札にする〉⤵\nサポートフィールドにいる、名称に「ウィーズリー」を含むコスト3以下の味方キャラ1枚までを、メインフィールドに移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/513ad9ea-c594-46f7-b764-6b5656df301a.png"
+  },
+  {
+    "id": 402,
+    "cardNumber": "03-069",
+    "cardName": "ダイアゴン横丁",
+    "cardType": {
+      "id": 9,
+      "value": "Location"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔宣言〕〔自分のメインフェイズ〕⤵\nデッキの上から1枚を見て、その中からItemカード1枚までを公開し、手札に移す。その後、残りのカードを任意の順番でデッキの下に移す。\n\n≪ブレイク≫このカードをサポートフィールドに出す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5f998110-db0c-4161-bd78-4087d4c7e831.png"
+  },
+  {
+    "id": 403,
+    "cardNumber": "03-070",
+    "cardName": "クィディッチ競技場",
+    "cardType": {
+      "id": 9,
+      "value": "Location"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔Pリンク【クィディッチ】〕〔宣言〕〔自分のメインフェイズ〕⤵\nデッキの上から2枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開したカードが全て【クィディッチ】の場合、カードを1枚引き、手札1枚を捨て札にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/485d879f-c72c-4559-9acf-1c33a3fd23ff.png"
+  },
+  {
+    "id": 404,
+    "cardNumber": "03-071",
+    "cardName": "ブラッジャー",
+    "cardType": {
+      "id": 11,
+      "value": "Item"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n相手の【クィディッチ】カード1枚までを、ダウンさせる。\n\n≪ブレイク≫このカードを、無償で使用できる。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/dd93a6dc-9c0d-4fd3-acd4-0a317a8f7920.png"
+  },
+  {
+    "id": 405,
+    "cardNumber": "03-072",
+    "cardName": "マンドレイク",
+    "cardType": {
+      "id": 11,
+      "value": "Item"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\nAPが4以下の相手キャラ1枚までは、次の相手のスタンバイフェイズに活動状態にできない。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/34953f6b-c784-480c-b672-a36d672a5604.png"
+  },
+  {
+    "id": 406,
+    "cardNumber": "03-073",
+    "cardName": "煙突飛行粉",
+    "cardType": {
+      "id": 11,
+      "value": "Item"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n自分のデッキの上から1枚を公開する。Locationカードが表になった場合、サポートフィールドに出してもよい。Location以外のカードが表になった場合、デッキをシャッフルする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/90ade42b-9744-4a9a-b0ea-16fdac593071.png"
+  },
+  {
+    "id": 407,
+    "cardNumber": "03-074",
+    "cardName": "空飛ぶ車",
+    "cardType": {
+      "id": 11,
+      "value": "Item"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "≪装備≫〔常時〕\nこのカードを装備している「ハリー・ポッター」または「ロン・ウィーズリー」のカードを、±0/+1する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/78bcdcc6-a5c9-4cdb-a7f1-b3eddb967aff.png"
+  },
+  {
+    "id": 408,
+    "cardNumber": "03-075",
+    "cardName": "吼えメール",
+    "cardType": {
+      "id": 11,
+      "value": "Item"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\nDPが3以下の相手キャラ1枚までを、ダウンさせる。\n\n≪ブレイク≫相手キャラ1枚までを、休息状態にする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 19,
+        "value": "手紙"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/3aaa9de8-66ed-43c2-8318-23c346e8fc02.png"
+  },
+  {
+    "id": 409,
+    "cardNumber": "03-076",
+    "cardName": "秘密の部屋は開かれた",
+    "cardType": {
+      "id": 12,
+      "value": "Event"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n相手の【ホグワーツ】カード全てを、次の自分のターン開始時まで、-1/-1する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/0c86b084-94f2-4757-a9f9-8735f345d936.png"
+  },
+  {
+    "id": 410,
+    "cardNumber": "03-T01",
+    "cardName": "蛇",
+    "cardType": {
+      "id": 14,
+      "value": "Character/Token"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 1,
+    "text": null,
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 28,
+        "value": "蛇"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 177,
+        "question": "メインフィールドが上限枚数に達している状態で03-035「サーペンソーティア」を使用し、決闘中の味方キャラを捨て札に移して「蛇」トークンを出した場合、行われている決闘はどうなりますか。",
+        "answer": "決闘を行っていた味方キャラが捨て札に置かれた時点で、決闘は中断されます。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 178,
+        "question": "「蛇」のトークンカードを決闘場に2枚以上出せますか？",
+        "answer": "出せません。詳しくは、オフィシャルルールマニュアルの「Tokenカード」の項目をご覧ください。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/eaaef46f-059b-4417-a081-c949c03d7bbc.png"
+  },
+  {
+    "id": 411,
+    "cardNumber": "03-T02",
+    "cardName": "ナメクジ",
+    "cardType": {
+      "id": 14,
+      "value": "Character/Token"
+    },
+    "rarity": {
+      "id": 19,
+      "value": "N"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 0,
+    "dp": 1,
+    "text": "〔常時〕\nこのカードは、アタックできない。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/79344b49-0988-419f-aa34-b014a7023d31.png"
+  },
+  {
+    "id": 329,
+    "cardNumber": "Pt013",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 8,
+      "value": "Pt"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\nデッキの上から5枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/45bd9a02-5c6e-4669-a742-a45ec9038fd1.png"
+  },
+  {
+    "id": 330,
+    "cardNumber": "Pt014",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 8,
+      "value": "Pt"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\n相手キャラ1枚までを、ターン終了時まで、メインフィールドの味方の【クィディッチ】カード1枚につき、-1/-1する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 164,
+        "question": "Pt014「ドラコ・マルフォイ」の効果の、「メインフィールドの味方の【クィディッチ】カード1枚につき」には、02-074「ニンバス2000」などの装備カードも含まれますか。",
+        "answer": "はい。含まれます。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/77ef04e3-9f2c-4df0-befb-da7742881ace.png"
+  },
+  {
+    "id": 331,
+    "cardNumber": "Pt015",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 8,
+      "value": "Pt"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔常時〕〔自分のターン〕\n味方キャラが決闘で相手キャラをダウンさせた場合、味方「ギルデロイ・ロックハート」のカードを1枚まで選び、選んだカードが決闘をしたことにする。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 165,
+        "question": "Pt015「ギルデロイ・ロックハート」の効果はどのように処理しますか。",
+        "answer": "味方キャラが決闘で相手キャラをダウンさせた場合、ダウンさせたという決闘の結果のみを味方「ギルデロイ・ロックハート」のカードに移すことができます。その際、決闘を行った味方キャラや「ギルデロイ・ロックハート」のカードの状態などは変わりません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 166,
+        "question": "Pt015「ギルデロイ・ロックハート」の効果で、キャラが決闘で相手キャラをダウンさせた場合、相手の〔反撃〕の効果を味方「ギルデロイ・ロックハート」のカードに移すことはできますか。",
+        "answer": "いいえ。できません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 167,
+        "question": "Pt015「ギルデロイ・ロックハート」の効果で、サポートフィールドにいる「ギルデロイ・ロックハート」のカードに決闘の結果を移すことはできますか。",
+        "answer": "はい。可能です。ただし、決闘の結果を移したサポートフィールドの「ギルデロイ・ロックハート」が≪サポーター≫を持たない場合、そのカードの効果は発動できません。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 168,
+        "question": "味方キャラが決闘で相手キャラをダウンさせたとき、Pt015「ギルデロイ・ロックハート」の効果を使用しないことはできますか。",
+        "answer": "いいえ。効果は必ず発動します。しかし、味方「ギルデロイ・ロックハート」のカードを選択しないことは可能です。その場合、決闘で相手キャラをダウンさせた味方キャラが決闘をしたこととして処理されます。",
+        "updatedAt": "2026-10-21"
+      },
+      {
+        "id": 216,
+        "question": "パートナーがPt015「ギルデロイ・ロックハート」で、03-011「ギルデロイ・ロックハート」、03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」がメインフィールドにいる状態です。\n03-025「ギルデロイ・ロックハート」、03-056「スーザン・ボーンズ」のカード2枚のアタックで相手キャラを決闘でダウンさせました。\nこの場合、アタックに参加した03-025「ギルデロイ・ロックハート」は自身で効果を、03-056「スーザン・ボーンズ」の決闘に勝利した結果をパートナー効果で03-011「ギルデロイ・ロックハート」に移すことは可能ですか。",
+        "answer": "はい。可能です。ただし、03-025「ギルデロイ・ロックハート」自身の効果を発動した後に、その決闘の結果を03-011「ギルデロイ・ロックハート」に移すことはできません。",
+        "updatedAt": "2026-11-12"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a4b3460f-d43a-4eb4-ab76-edbd1ba21edd.png"
+  },
+  {
+    "id": 332,
+    "cardNumber": "Pt016",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 8,
+      "value": "Pt"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\nサポートフィールドにいる名称に「ウィーズリー」を含むコスト5以下の味方キャラ1枚と、メインフィールドにいる名称に「ウィーズリー」を含む味方キャラ1枚を入れ替える。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [
+      {
+        "id": 169,
+        "question": "Pt016「ロン・ウィーズリー」の効果で、01-004「ロン・ウィーズリー＆ハーマイオニー・グレンジャー」を対象にすることはできますか。",
+        "answer": "はい。可能です。",
+        "updatedAt": "2026-10-21"
+      }
+    ],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1651c235-0ca5-43a0-9a09-af3747bf84dd.png"
+  },
+  {
+    "id": 333,
+    "cardNumber": "Pt017",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 8,
+      "value": "Pt"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\n味方の【マグル】カード全てを、ターン終了時まで、+3/±0する。",
+    "parallel": false,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/007465a4-dad0-485a-aa66-5e9ac7526e8e.png"
+  },
+  {
+    "id": 417,
+    "cardNumber": "03-003(holo)",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔連携〕：【クィディッチ】\n\n〔Pリンク【クィディッチ】〕〔常時〕\n【クィディッチ】カードの効果によって、このカードがデッキから公開されてデッキの下に移る場合、デッキの下に移す代わりに、決闘場か手札に移してもよい。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/cb75c5ac-731c-43a3-bbba-c0a80af13d48.png"
+  },
+  {
+    "id": 427,
+    "cardNumber": "03-003a",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔連携〕：【クィディッチ】\n\n〔Pリンク【クィディッチ】〕〔常時〕\n【クィディッチ】カードの効果によって、このカードがデッキから公開されてデッキの下に移る場合、デッキの下に移す代わりに、決闘場か手札に移してもよい。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1a3f1db2-d66e-4b89-bfe7-326e6fff7fdc.png"
+  },
+  {
+    "id": 418,
+    "cardNumber": "03-004(holo)",
+    "cardName": "オリバー・ウッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": null,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕\nサポートフィールドにいる、コスト2以下の味方キャラ1枚までを、メインフィールドに移し、そのカードを、ターン終了時まで、+1/+1する。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b6abc9ad-cf5c-48da-aba5-c672269da3e4.png"
+  },
+  {
+    "id": 428,
+    "cardNumber": "03-004a",
+    "cardName": "オリバー・ウッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 4,
+    "mp": null,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕\nサポートフィールドにいる、コスト2以下の味方キャラ1枚までを、メインフィールドに移し、そのカードを、ターン終了時まで、+1/+1する。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/3fe0981d-b354-4529-8762-99f9f5bfe868.png"
+  },
+  {
+    "id": 419,
+    "cardNumber": "03-005(holo)",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔常時〕\nこのカードか味方キャラがサポートフィールドからメインフィールドに移った場合、味方キャラ1枚までを、ターン終了時まで、+2/+2する。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/fa420967-5dce-42e6-8db2-3d5c6a697f84.png"
+  },
+  {
+    "id": 429,
+    "cardNumber": "03-005a",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔常時〕\nこのカードか味方キャラがサポートフィールドからメインフィールドに移った場合、味方キャラ1枚までを、ターン終了時まで、+2/+2する。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/2c09eb1b-070b-4103-9c86-6f9a1b7c48a5.png"
+  },
+  {
+    "id": 420,
+    "cardNumber": "03-006(holo)",
+    "cardName": "フレッド・ウィーズリー＆ジョージ・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔速攻〕\n\n〔自動〕〔エントリー〕\nメインフィールドにいる、活動状態の味方キャラ1枚は、次の相手のターン終了時まで、アタックとブロックをすることができない。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/c10e4689-f2ef-4a4f-9bc8-3d50d3b36352.png"
+  },
+  {
+    "id": 430,
+    "cardNumber": "03-006a",
+    "cardName": "フレッド・ウィーズリー＆ジョージ・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔速攻〕\n\n〔自動〕〔エントリー〕\nメインフィールドにいる、活動状態の味方キャラ1枚は、次の相手のターン終了時まで、アタックとブロックをすることができない。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/f2cc088d-528b-4ad5-ba4a-468c3d994e4c.png"
+  },
+  {
+    "id": 421,
+    "cardNumber": "03-007(holo)",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ハーマイオニー・グレンジャー」〕〔自動〕〔エントリー〕\n自分の捨て札からMagicカード2枚をデッキの下に移し、元々のAPが4以下のキャラ1枚までを、ダウンさせる。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/ce58882a-0070-4262-8f73-19f638e61483.png"
+  },
+  {
+    "id": 431,
+    "cardNumber": "03-007a",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ハーマイオニー・グレンジャー」〕〔自動〕〔エントリー〕\n自分の捨て札からMagicカード2枚をデッキの下に移し、元々のAPが4以下のキャラ1枚までを、ダウンさせる。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/405e6d97-c5e5-4ab4-8c1b-61f71d351972.png"
+  },
+  {
+    "id": 432,
+    "cardNumber": "03-007b",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 16,
+      "value": "SR★★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ハーマイオニー・グレンジャー」〕〔自動〕〔エントリー〕\n自分の捨て札からMagicカード2枚をデッキの下に移し、元々のAPが4以下のキャラ1枚までを、ダウンさせる。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/6185ce49-f540-4521-a8b6-7ec22813180c.png"
+  },
+  {
+    "id": 422,
+    "cardNumber": "03-008(holo)",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔速攻〕\n\n〔Pリンク【クィディッチ】〕〔自動〕〔エントリー〕\n自分のメインフィールドに【スリザリン】カードが3枚以上ある場合、コスト4以下の相手キャラ1枚までを、休息状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/50c2b462-1e1f-4cb3-949d-257e544458ca.png"
+  },
+  {
+    "id": 433,
+    "cardNumber": "03-008a",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔速攻〕\n\n〔Pリンク【クィディッチ】〕〔自動〕〔エントリー〕\n自分のメインフィールドに【スリザリン】カードが3枚以上ある場合、コスト4以下の相手キャラ1枚までを、休息状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/7894c842-a10d-475a-b04f-48fc5ffbd0e4.png"
+  },
+  {
+    "id": 423,
+    "cardNumber": "03-009(holo)",
+    "cardName": "ビンセント・クラッブ＆グレゴリー・ゴイル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 4,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔アタック〕\n次のうちから1つを選ぶ。\n・カードを1枚引き、手札1枚を捨て札にする。\n・相手キャラ1枚までを、ターン終了時まで、-2/-2する。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b4a97dbe-16d9-400a-8c08-30974092679f.png"
+  },
+  {
+    "id": 434,
+    "cardNumber": "03-009a",
+    "cardName": "ビンセント・クラッブ＆グレゴリー・ゴイル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 4,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔アタック〕\n次のうちから1つを選ぶ。\n・カードを1枚引き、手札1枚を捨て札にする。\n・相手キャラ1枚までを、ターン終了時まで、-2/-2する。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/4c629d94-54ee-4a1b-a417-4278a3fc4a30.png"
+  },
+  {
+    "id": 424,
+    "cardNumber": "03-010(holo)",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 7,
+    "dp": 7,
+    "text": "〔Pリンク【教師】〕〔自動〕〔エントリー〕\nデッキの上から7枚を見て、カード名が異なるMagicカードを3枚まで公開し、手札に移す。その後、デッキをシャッフルする。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/55fbe681-03aa-4b5e-9194-eae5aa1770a9.png"
+  },
+  {
+    "id": 435,
+    "cardNumber": "03-010a",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 7,
+    "dp": 7,
+    "text": "〔Pリンク【教師】〕〔自動〕〔エントリー〕\nデッキの上から7枚を見て、カード名が異なるMagicカードを3枚まで公開し、手札に移す。その後、デッキをシャッフルする。\n\n≪ブレイク≫コスト3以下の相手キャラ1枚までを、MPフィールドに置く。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/bd6d052c-7c73-47fe-8c15-4eb9339364b2.png"
+  },
+  {
+    "id": 425,
+    "cardNumber": "03-011(holo)",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 7,
+    "dp": 9,
+    "text": "〔常時〕\n相手のメインフィールドのキャラ1枚につき、このカードを、-2/-2する。\n\n〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕〔ターン1回〕\nこのカードが決闘で相手のキャラをダウンさせた場合、カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/1fdbed81-2ae4-4c55-909c-1ec7d7f97e2a.png"
+  },
+  {
+    "id": 436,
+    "cardNumber": "03-011a",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 7,
+    "dp": 9,
+    "text": "〔常時〕\n相手のメインフィールドのキャラ1枚につき、このカードを、-2/-2する。\n\n〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕〔ターン1回〕\nこのカードが決闘で相手のキャラをダウンさせた場合、カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9e327e59-33cd-43b4-acd4-e911e8bd7ad6.png"
+  },
+  {
+    "id": 426,
+    "cardNumber": "03-012(holo)",
+    "cardName": "ダドリー・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 14,
+      "value": "SR"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 3,
+    "dp": 4,
+    "text": "〔挑発〕\n\n〔Pリンク【ダーズリー家】〕〔自動〕〔エントリー〕\nコスト5以下の相手キャラ1枚までを、手札に戻す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/379b0f97-ad3c-4f9a-8953-e9eb8d744466.png"
+  },
+  {
+    "id": 437,
+    "cardNumber": "03-012a",
+    "cardName": "ダドリー・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 15,
+      "value": "SR★"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 3,
+    "dp": 4,
+    "text": "〔挑発〕\n\n〔Pリンク【ダーズリー家】〕〔自動〕〔エントリー〕\nコスト5以下の相手キャラ1枚までを、手札に戻す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9881983f-e93e-4d50-a0cf-b29db2ae6c1e.png"
+  },
+  {
+    "id": 438,
+    "cardNumber": "03-013a",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕/〔アタック〕\nデッキの上から4枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開したカードが全て【クィディッチ】の場合、カードを2枚引き、手札2枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/f9b07378-41b6-4434-87b3-64a92a739745.png"
+  },
+  {
+    "id": 439,
+    "cardNumber": "03-014a",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔エントリー〕/〔ダウン〕\nデッキの上から4枚を公開し、任意の順番で裏向きにしてデッキの下に移す。公開したカードが全て【クィディッチ】の場合、コスト4以下の相手キャラ1枚までは、次の自分のターン開始時まで、アタックできない。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/c2a1ec40-de0f-416d-ad15-b6b455a2a183.png"
+  },
+  {
+    "id": 440,
+    "cardNumber": "03-015a",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔自分のターン終了時〕\nコスト1以下の味方キャラ1枚までを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/889803b5-2298-4c65-8838-4846e45bbb2a.png"
+  },
+  {
+    "id": 441,
+    "cardNumber": "03-016a",
+    "cardName": "マーカス・フリント",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 3,
+    "text": "〔Pリンク【クィディッチ】〕〔自動〕〔エントリー〕\nデッキの上から1枚を見て、その中から【スリザリン】カード1枚までを公開し、手札に移す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/2126976c-79c6-47d1-b8ce-654d603afeee.png"
+  },
+  {
+    "id": 442,
+    "cardNumber": "03-017a",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 2,
+    "dp": 2,
+    "text": "〔Pリンク【グリフィンドール】〕〔自動〕〔自分のターン終了時〕\nこのターン中、このカードが他のカードとアタックしていた場合、このカードを、活動状態にする。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/db0ceda6-f23e-4e00-b7b1-6fa960cc3e76.png"
+  },
+  {
+    "id": 443,
+    "cardNumber": "03-018a",
+    "cardName": "アーサー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔自動〕〔自分のターン終了時〕\nサポートフィールドにいる名称に「ウィーズリー」を含むコスト3以下の味方キャラ1枚と、メインフィールドにいる名称に「ウィーズリー」を含む味方キャラ1枚を入れ替えてもよい。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 9,
+        "value": "魔法使い"
+      },
+      {
+        "id": 27,
+        "value": "魔法省"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/4ed5fa20-ed9c-428f-954a-78bf799a228b.png"
+  },
+  {
+    "id": 444,
+    "cardNumber": "03-019a",
+    "cardName": "モリー・ウィーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\nデッキの上から3枚を見て、その中から名称に「ウィーズリー」を含むコスト3以下のカード1枚までを公開し、サポートフィールドに出す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5f6672ed-0301-44b6-95d2-d46bde12675f.png"
+  },
+  {
+    "id": 445,
+    "cardNumber": "03-020a",
+    "cardName": "アルバス・ダンブルドア",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 5,
+    "text": "〔Pリンク「アルバス・ダンブルドア」〕〔常時〕\n自分の手札にあるコスト6以上の【教師】カードは、コスト-1を得る。\n\n≪ブレイク≫カードを2枚引き、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/b8423e7e-ddf6-4686-9e14-8ec9af838ff4.png"
+  },
+  {
+    "id": 446,
+    "cardNumber": "03-021a",
+    "cardName": "ミネルバ・マクゴナガル",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔自動〕〔エントリー〕\n自分の捨て札にある、Magicカード1枚までを、手札に移す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/78b94d2c-3124-4b1a-903f-0ca47a49ceba.png"
+  },
+  {
+    "id": 447,
+    "cardNumber": "03-022a",
+    "cardName": "セブルス・スネイプ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 6,
+    "mp": 1,
+    "ap": 6,
+    "dp": 7,
+    "text": "〔Pリンク【スリザリン】〕〔自動〕〔エントリー〕\nサポートフィールドにいる、相手キャラ1枚までを、捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/79bd87eb-c93c-4e17-b7af-878d1d284a36.png"
+  },
+  {
+    "id": 448,
+    "cardNumber": "03-023a",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 5,
+    "mp": 1,
+    "ap": 6,
+    "dp": 6,
+    "text": "〔自動〕〔アタック〕〔ターン1回〕\nメインフィールドにいる、味方「ギルデロイ・ロックハート」のカード1枚を休息状態にし、このカードを活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9e161987-40c8-4c1e-878d-682f45fb6660.png"
+  },
+  {
+    "id": 449,
+    "cardNumber": "03-024a",
+    "cardName": "ハーマイオニー・グレンジャー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 5,
+    "dp": 5,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔自動〕〔自分のターン終了時〕\n味方キャラ1枚までを活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 13,
+        "value": "魔女"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/a09cf218-bdc2-4109-9643-c3206d07796c.png"
+  },
+  {
+    "id": 450,
+    "cardNumber": "03-025a",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 3,
+    "text": "〔挑発〕\n\n〔Pリンク「ギルデロイ・ロックハート」〕〔常時〕〔ターン1回〕\nこのカードが決闘で相手のキャラをダウンさせた場合、コスト4以下の味方キャラ1枚までを、活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9f014bf2-443d-4894-9f18-13bb54a8f265.png"
+  },
+  {
+    "id": 451,
+    "cardNumber": "03-026a",
+    "cardName": "ルビウス・ハグリッド",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 4,
+    "dp": 4,
+    "text": "〔Pリンク「ルビウス・ハグリッド」〕〔自動〕〔エントリー〕/〔アタック〕\nカードを1枚引き、手札1枚を捨て札にする。\n\n≪ブレイク≫味方キャラ1枚までを、活動状態にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/494c5d58-e90f-4582-ae4e-1dca4aead448.png"
+  },
+  {
+    "id": 452,
+    "cardNumber": "03-027a",
+    "cardName": "フォークス",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 3,
+    "dp": 2,
+    "text": "〔宣言〕〔自分のメインフェイズ〕\n自分のMPフィールドにカードが4枚以上あり、このカードが捨て札にある時に宣言できる。このカードをサポートフィールドに出す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 17,
+        "value": "魔法生物"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/3db0cea6-75ed-428e-bb26-e1b446ef5921.png"
+  },
+  {
+    "id": 453,
+    "cardNumber": "03-028a",
+    "cardName": "ルシウス・マルフォイ",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 2,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔自動〕〔エントリー〕\nデッキの上から1枚を、裏向きでこのカードの下に重ねる。\n\n〔宣言〕〔自分のメインフェイズ〕\n味方キャラの下にある裏向きのカードを1枚捨て札にし、相手キャラ1枚までを、ターン終了時まで、-1/-1する。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [
+      {
+        "id": 2,
+        "value": "Magic"
+      }
+    ],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/5284508c-1734-4a05-ba04-9dc00b439efd.png"
+  },
+  {
+    "id": 454,
+    "cardNumber": "03-029a",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 3,
+    "mp": 1,
+    "ap": 3,
+    "dp": 4,
+    "text": "〔Pリンク「バーノン・ダーズリー」〕〔自動〕〔アタック〕\n相手の【魔法使い】と【魔女】のカード全てを、ターン終了時まで、-1/-1する。\n\n≪ブレイク≫相手は、手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/74b3811a-0e92-452b-97c7-8d4e665baf38.png"
+  },
+  {
+    "id": 455,
+    "cardNumber": "03-030a",
+    "cardName": "ペチュニア・ダーズリー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 4,
+    "mp": 1,
+    "ap": 2,
+    "dp": 4,
+    "text": "〔Pリンク「バーノン・ダーズリー」〕〔自動〕〔エントリー〕/〔アタック〕\n相手のMPフィールドのカード1枚を指定する。指定したカードは次の相手のスタンバイフェイズに活動状態にできない。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/34d32e52-d862-4639-979f-d5948878cd9b.png"
+  },
+  {
+    "id": 456,
+    "cardNumber": "03-031a",
+    "cardName": "ドビー",
+    "cardType": {
+      "id": 8,
+      "value": "Character"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": 1,
+    "dp": 2,
+    "text": "≪サポーター≫\n〔自動〕〔エントリー〕\nサポートフィールドにいる、元々のAP1以下の相手キャラ1枚またはコスト1の相手カード1枚までを、捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 17,
+        "value": "魔法生物"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9ad82b68-bd80-43c3-bb72-6b81e93b03ce.png"
+  },
+  {
+    "id": 457,
+    "cardNumber": "03-032a",
+    "cardName": "エクスペリアームス",
+    "cardType": {
+      "id": 10,
+      "value": "Magic"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔使用〕〔自分のメインフェイズ〕\n次のうちから2つまでを選ぶ。\n・≪装備≫を持つ相手のItemカード1枚までを、捨て札にする。\n・相手の手札が4枚以上ある場合、相手の手札1枚を捨て札にする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/40221281-b4d4-4df3-8778-0dd2558c11af.png"
+  },
+  {
+    "id": 458,
+    "cardNumber": "03-036a",
+    "cardName": "決闘クラブ",
+    "cardType": {
+      "id": 12,
+      "value": "Event"
+    },
+    "rarity": {
+      "id": 18,
+      "value": "R★"
+    },
+    "cost": 1,
+    "mp": 1,
+    "ap": null,
+    "dp": null,
+    "text": "〔Pリンク「ギルデロイ・ロックハート」〕〔使用〕〔自分のメインフェイズ〕\nメインフィールドにいる活動状態の味方のキャラ1枚を休息状態にし、メインフィールドにいる相手のキャラ1枚と決闘させ、味方のキャラがアタックしたものとして勝敗判定を行う。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/12f22063-eb74-4c91-a476-922beba0ee91.png"
+  },
+  {
+    "id": 412,
+    "cardNumber": "Pt013a",
+    "cardName": "ハリー・ポッター",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 9,
+      "value": "Pt★"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\nデッキの上から5枚を見て、その中から【クィディッチ】カード1枚までを公開し、手札に移す。その後、残りのカードを任意の順番でデッキの下に移す。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/dc1ff1ae-9cea-44a8-8240-9422cfd409ff.png"
+  },
+  {
+    "id": 413,
+    "cardNumber": "Pt014a",
+    "cardName": "ドラコ・マルフォイ",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 9,
+      "value": "Pt★"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\n相手キャラ1枚までを、ターン終了時まで、メインフィールドの味方の【クィディッチ】カード1枚につき、-1/-1する。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 16,
+        "value": "クィディッチ"
+      },
+      {
+        "id": 12,
+        "value": "スリザリン"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/9438f2b0-b7ef-4e54-8cf9-ee6996a630b0.png"
+  },
+  {
+    "id": 414,
+    "cardNumber": "Pt015a",
+    "cardName": "ギルデロイ・ロックハート",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 9,
+      "value": "Pt★"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔常時〕〔自分のターン〕\n味方キャラが決闘で相手キャラをダウンさせた場合、味方「ギルデロイ・ロックハート」のカードを1枚まで選び、選んだカードが決闘をしたことにする。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 14,
+        "value": "教師"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/c1145057-66bb-43c3-93e9-40458626b2ae.png"
+  },
+  {
+    "id": 415,
+    "cardNumber": "Pt016a",
+    "cardName": "ロン・ウィーズリー",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 9,
+      "value": "Pt★"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\nサポートフィールドにいる名称に「ウィーズリー」を含むコスト5以下の味方キャラ1枚と、メインフィールドにいる名称に「ウィーズリー」を含む味方キャラ1枚を入れ替える。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 11,
+        "value": "グリフィンドール"
+      },
+      {
+        "id": 10,
+        "value": "ホグワーツ"
+      },
+      {
+        "id": 9,
+        "value": "魔法使い"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/feee7f5d-ca46-47dd-9249-3051f457f6e6.png"
+  },
+  {
+    "id": 416,
+    "cardNumber": "Pt017a",
+    "cardName": "バーノン・ダーズリー",
+    "cardType": {
+      "id": 7,
+      "value": "Partner"
+    },
+    "rarity": {
+      "id": 9,
+      "value": "Pt★"
+    },
+    "cost": null,
+    "mp": null,
+    "ap": null,
+    "dp": null,
+    "text": "〔アシスト〕①⤵ \n味方キャラ1枚までを、この決闘中、+1/±0する。\n\n〔宣言〕〔自分のメインフェイズ〕〔ゲーム中1回〕\n味方の【マグル】カード全てを、ターン終了時まで、+3/±0する。",
+    "parallel": true,
+    "canAddToDeck": true,
+    "tags": [
+      {
+        "id": 15,
+        "value": "ダーズリー家"
+      },
+      {
+        "id": 18,
+        "value": "マグル"
+      }
+    ],
+    "specialIcons": [],
+    "products": [
+      {
+        "id": 9,
+        "value": "ブースターパック／『ハリー・ポッターと秘密の部屋』 Part.1"
+      }
+    ],
+    "qas": [],
+    "imageUrl": "https://tcg.movic.jp/harrypotter/card-management/storage/cards/539fa2ee-8c71-4224-ae99-809b2648ba18.png"
   }
 ]
